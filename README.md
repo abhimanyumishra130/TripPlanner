@@ -49,8 +49,8 @@ The recommendations are based on weather suitability heuristics. They are not gu
 
 - Android
 - Kotlin
-- Minimum Android SDK: 26
-- Target SDK: 36
+- Minimum Android SDK: 24
+- Target SDK: 37
 - Java compatibility: 17
 
 ### Main technologies
@@ -316,7 +316,7 @@ Compose UI
 
 - Android Studio with support for the configured Android Gradle Plugin.
 - JDK 17.
-- Android SDK 36.
+- Android SDK 37.
 - Gradle wrapper included in the project.
 - Android emulator or physical device running Android 8.0 or later.
 
@@ -384,9 +384,9 @@ The objective is to validate business behavior independently of Android UI and e
 ./gradlew :feature:search:data:test
 ./gradlew :feature:search:ui:test
 
-./gradlew :feature:recommendations:domain:test
-./gradlew :feature:recommendations:data:test
-./gradlew :feature:recommendations:ui:test
+./gradlew :feature:recommendation:domain:test
+./gradlew :feature:recommendation:data:test
+./gradlew :feature:recommendation:ui:test
 ```
 
 ### Testing strategy
@@ -837,8 +837,6 @@ The developer remains responsible for:
 - Correcting compilation, runtime and logical issues.
 
 No claim of successful compilation, test execution or production readiness should be made unless it has been independently verified.
-
-**Verification status:** Complete this section with the actual build and test results from the final submitted commit. Document any known failures or incomplete features transparently.
 
 ---
 
