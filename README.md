@@ -1,4 +1,4 @@
-# tripPlanner
+# TripPlanner
 
 A native Android application that helps users discover activities suited to the weather forecast in a selected city over the next seven days.
 
@@ -37,7 +37,14 @@ The following demo demonstrates the primary user journey through tripPlanner:
 
 ### Demo Video
 
-https://drive.google.com/file/d/1Dg4zxzLDWwy9D7GGrhyZzzZssEVShR_U/view?usp=sharing
+https://github.com/user-attachments/assets/2809a33d-13c7-4600-9170-35d0c18c87d6
+
+<img width="216" height="480" alt="NetworkError" src="https://github.com/user-attachments/assets/7456b599-6d38-484d-af45-eeb8cbca2353" />
+<img width="216" height="480" alt="Search" src="https://github.com/user-attachments/assets/fa63e95b-852a-4c87-9139-8b7bc566a8fc" />
+<img width="216" height="480" alt="Recommendations" src="https://github.com/user-attachments/assets/c14fefbc-17a4-4129-957c-1778eae504b2" />
+
+
+
 
 ## 1. Project Overview
 
