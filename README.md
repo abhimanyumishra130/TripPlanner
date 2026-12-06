@@ -13,6 +13,32 @@ The application uses Open-Meteo's Geocoding and Forecast APIs. It does not requi
 
 ---
 
+## Demo
+
+### Application Walkthrough
+
+The following demo demonstrates the primary user journey through tripPlanner:
+
+1. **City Search:** Search for a city by entering its name. The application retrieves matching locations using the Open-Meteo Geocoding API.
+
+2. **City Selection:** Select a city from the search results. The application uses its geographical coordinates and timezone to retrieve the weather forecast.
+
+3. **Seven-Day Forecast:** View the daily weather information for the selected city, including temperature, precipitation, snowfall, wind speed and sunshine duration where available.
+
+4. **Activity Recommendations:** Explore four activity categories:
+   - Skiing
+   - Surfing
+   - Outdoor sightseeing
+   - Indoor sightseeing
+
+5. **Ranked Recommendations:** Activities are ranked according to their weather suitability score. Each recommendation displays its score, confidence level, supporting reasons and relevant limitations.
+
+6. **Day Selection:** Switch between forecast days to explore how activity suitability changes throughout the week.
+
+### Demo Video
+
+https://drive.google.com/file/d/1Dg4zxzLDWwy9D7GGrhyZzzZssEVShR_U/view?usp=sharing
+
 ## 1. Project Overview
 
 ### Objective
