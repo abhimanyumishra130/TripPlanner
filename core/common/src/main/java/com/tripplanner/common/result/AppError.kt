@@ -8,6 +8,10 @@ sealed interface AppError {
 
     data object InvalidResponse : AppError
 
+    data class InvalidInput(
+        val message: String
+    ) : AppError
+
     data class Unknown(
         val message: String? = null
     ) : AppError
